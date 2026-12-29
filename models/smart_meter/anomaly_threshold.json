@@ -1,6 +1,0 @@
-{
-    "model": "Random Forest",
-    "positive_class": "Abnormal",
-    "threshold": 0.35,
-    "selection_metric": "Validation F1"
-}
