@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Raw and processed datasets (large files)
+datasets/raw/*
+datasets/processed/*.csv
+
+# Keep folder placeholders
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
+
+# Node.js
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Environment files
+.env
+.env.*
+!.env.example
